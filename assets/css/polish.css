@@ -1,0 +1,78 @@
+/* Reversible presentation layer; all existing content and behavior retained. */
+:root{--paper:#faf9f6;--ink:#292923;--olive:#626b59;--line:#deded4;--wash:#f1f0ea}
+body,#ss-archive,#ss-about,#ss-services{background:var(--paper);color:var(--ink)}
+body .site-header,#ss-archive .site-header,#ss-about .site-header,#ss-services .site-header{padding:25px 5%;border-color:var(--line);background:var(--paper)}
+.site-header .brand{font-weight:500;letter-spacing:2px}
+body .site-header nav,#ss-archive .site-header nav,#ss-about .site-header nav,#ss-services .site-header nav{gap:28px}
+.site-header nav a{padding:5px 0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--olive);outline-offset:4px}
+#ss-archive .opening{height:430px;place-items:end start;padding:0 7% 44px}
+#ss-archive .opening img{filter:brightness(.78)}
+#ss-archive .opening:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101b18a3,transparent 80%);pointer-events:none}
+#ss-archive h1{z-index:1;text-align:left;font-size:46px;letter-spacing:4px;line-height:1.12}
+#ss-archive h1 span{font-size:38px}
+#ss-archive .sections{padding:23px 5%;gap:48px;justify-content:center;border-color:var(--line);color:#454a3e}
+#ss-archive .collection,#ss-archive .credits{max-width:1120px;padding:48px 34px;margin:auto}
+#ss-archive h2{font-size:22px;font-weight:400;letter-spacing:1.8px;margin-bottom:32px;line-height:1.35}
+#ss-archive .posters{column-gap:28px;row-gap:32px}
+#ss-archive .posters img,#ss-archive .posters>div>img{padding:5px;border:1px solid var(--line);background:var(--wash)}
+#ss-archive h3{font-size:12px;letter-spacing:.8px;line-height:1.55;margin-top:16px}
+#ss-archive .posters a>span{font-size:15px;line-height:1.6}
+#ss-archive .credits{border-color:var(--line)}
+#ss-archive .section-note{margin-bottom:30px;line-height:1.6}
+#ss-archive .festival-list{max-width:850px;margin:auto;gap:15px 40px;line-height:1.65;color:#4f5048}
+#ss-archive .recognition{margin:32px auto 0;max-width:850px;padding:28px;background:var(--wash)}
+#ss-archive .recognition p{line-height:1.6}
+#ss-archive .streaming ul{max-width:900px;margin:auto;gap:18px 32px;font-size:20px;color:#4f5048}
+#ss-archive .pack-grid{gap:30px 28px}
+#ss-archive .pack-grid img,.sound-pack>img{padding:5px;border:1px solid var(--line);background:var(--wash)}
+#ss-archive .pack-intro{max-width:560px;line-height:1.8}
+#ss-archive .includes{margin-bottom:22px}
+#ss-archive .shop-link{margin-bottom:32px}
+#ss-archive .shop-link a{display:inline-block;border-bottom:1px solid #929888;padding-bottom:5px}
+#ss-archive .services,#ss-about .practice{background:var(--wash)}
+#ss-archive .services{padding:45px 25px 50px}
+#ss-about .portrait img{object-position:center top}
+#ss-about .biography{padding:48px 30px}
+#ss-about .copy{max-width:740px}
+#ss-about .copy p{font-size:17px;line-height:1.85;color:#4f5048}
+#ss-about .copy .lead{font-size:19px}
+#ss-about .practice{padding:38px max(30px,calc((100% - 740px)/2))}
+#ss-services .intro{padding:52px 25px 42px}
+#ss-services .offerings{max-width:850px}
+#ss-services article{border-color:var(--line);padding:28px 0}
+#ss-services article p{line-height:1.85;color:#4f5048}
+#ss-services h1,.page-intro h1{font-size:36px;letter-spacing:2.5px}
+.page-intro{padding:48px 25px 35px;max-width:700px}
+.page-intro p{color:#4f5048}
+.sound-grid{max-width:1120px;gap:40px 28px;padding:0 34px 50px}
+.sound-pack h2{font-size:14px;letter-spacing:.8px;margin-top:18px}
+.download-link{border-color:#aeb3a4;color:#454a3e;background:transparent;padding:14px 20px}
+.download-link:hover{background:#eeeee5;border-color:var(--olive)}
+.score-pack-track-select,.score-pack-track-button,#download-email{border:1px solid #c9cbbf;background:var(--paper);color:var(--ink);border-radius:0}
+.action{background:#626b59;color:white;border:0}
+.action:hover{background:#4c5545}
+.download-panel{padding-top:50px}
+.download-panel h1{font-size:30px;letter-spacing:2px}
+body .site-footer,#ss-archive .site-footer,#ss-about .site-footer,#ss-services .site-footer{background:var(--wash);border-color:var(--line);padding:28px 5%;line-height:1.7}
+@media(max-width:760px){
+ body .site-header,#ss-archive .site-header,#ss-about .site-header,#ss-services .site-header{padding:22px 6%;gap:15px}
+ body .site-header nav,#ss-archive .site-header nav,#ss-about .site-header nav,#ss-services .site-header nav{gap:18px 24px}
+ #ss-archive .opening{height:300px;padding:0 6% 30px}
+ #ss-archive h1{font-size:36px;letter-spacing:3px}
+ #ss-archive h1 span{font-size:30px}
+ #ss-archive .sections{gap:17px 25px;padding:20px 6%;font-size:10px}
+ #ss-archive .collection,#ss-archive .credits{padding:34px 6%}
+ #ss-archive h2{font-size:20px;margin-bottom:26px}
+ #ss-archive .posters,#ss-archive .pack-grid{gap:28px 18px}
+ #ss-archive h3{font-size:11px}
+ #ss-archive .festival-list{gap:13px;line-height:1.6}
+ #ss-archive .streaming ul{font-size:18px;gap:15px 24px}
+ #ss-about .biography{padding:35px 6%}
+ #ss-about .copy p{font-size:16px}
+ #ss-about .copy .lead{font-size:18px}
+ #ss-about .practice{padding:32px 6%}
+ .sound-grid{padding:0 6% 40px;gap:32px 20px}
+ .page-intro{padding-top:35px}
+ #ss-services h1,.page-intro h1{font-size:30px}
+}
